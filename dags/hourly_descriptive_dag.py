@@ -24,7 +24,6 @@ def run_hourly_descriptive():
         ORDER BY ts
     """
 
-    # Простое чтение через psycopg2 без дополнительных зависимостей
     with psycopg2.connect(DATA_DB_CONN.replace("postgresql+psycopg2", "postgresql")) as conn:
         with conn.cursor() as cur:
             cur.execute(query)
