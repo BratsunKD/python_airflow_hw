@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitcoin-airflow-hw"
+version = "0.1.0"
+description = "Airflow homework: BTC/RUB data collection and analysis with Postgres"
+authors = [{ name = "Student" }]
+requires-python = ">=3.10"
+dependencies = [
+  "polars>=1.6.0",
+  "matplotlib>=3.8.0",
+  "requests>=2.31.0",
+  "beautifulsoup4>=4.12.0",
+  "psycopg2-binary>=2.9.0",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+
